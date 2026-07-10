@@ -49,3 +49,7 @@ Ken Imoto ([@kenimo49](https://github.com/kenimo49))
 
 ## License
 MIT
+
+---
+
+If this project saved you time, you can [sponsor its continued maintenance](https://github.com/sponsors/kenimo49).
