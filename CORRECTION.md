@@ -31,7 +31,11 @@ The original "34 of the top 50 AI excess words (68%) increased" used token count
 
 AI-excess words increased about 15 points more often than comparable words, but few increases are individually significant. This is a weak signal of drift, not strong evidence of coevolution. Median article length is about 5,200 characters in both periods.
 
-## 4. Sensitivity of the other results (`scripts/correction/sensitivity.py`)
+## 4. Model label
+
+The model labelled "GPT-OSS 20B (Swallow)" in the paper was run as `gpt-oss:20b` via Ollama (`data/ai_samples/metadata.json`, `scripts/generate_samples.py`). It is not a Swallow model; explanations that attribute its behaviour to Japanese-specific training do not hold.
+
+## 5. Sensitivity of the other results (`scripts/correction/sensitivity.py`)
 
 Using only the 228 earlier articles as the human side widens the AI–human differences:
 
