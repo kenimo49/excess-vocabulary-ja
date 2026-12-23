@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19233934.svg)](https://doi.org/10.5281/zenodo.19233934)
 
+> **Correction (2026-12-23):** the human baseline period, the token-based excess-word statistics, and the coevolution figure (68%) are corrected. See [CORRECTION.md](CORRECTION.md).
+
 日本語AI生成テキストにおけるexcess vocabulary（過剰語彙）の定量分析。
 
 ![Excess Words Top 30](results/figures/excess_words_top30.png)
@@ -18,11 +20,11 @@ AI生成テキストに特徴的な語彙パターンを特定した研究。
 - 7つのLLM（Claude 3 Haiku, Claude Sonnet 4, Claude Opus 4, GPT-3.5, GPT-4o, GPT-OSS 20B, Llama 3.2 1B）の日本語excess wordsを特定
 - Claude世代間でslop語彙が増加する傾向を発見
 - 英語excess words（delve, intricate等）に対応する日本語語彙を同定
-- LLM登場前後（2020-2022 vs 2024-2026）の人間記事で共進化の兆候を確認
+- LLM登場前後（2020-2023 vs 2024-2026）の人間記事で共進化の兆候を確認 ※2026-12-23 訂正あり (CORRECTION.md)
 
 ## Dataset
 - AI-generated samples: 350 articles (7 models × 10 themes × 5 trials)
-- Human corpus (pre-LLM): 700 articles from Qiita/Zenn (2020-2022)
+- Human corpus: 700 articles from Qiita/Zenn (2020-2023; 228 published before ChatGPT's release — corrected 2026-12-23, see [CORRECTION.md](CORRECTION.md))
 - Human corpus (post-LLM): ~479 articles from Qiita/Zenn (2024-2026)
 
 ## Methodology
