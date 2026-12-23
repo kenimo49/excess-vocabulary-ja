@@ -1,6 +1,6 @@
 # Excess Vocabulary in Japanese AI-Generated Text
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19233934.svg)](https://doi.org/10.5281/zenodo.19233934)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19233933.svg)](https://doi.org/10.5281/zenodo.19233933)
 
 > **Correction (2026-12-23):** the human baseline period, the token-based excess-word statistics, and the coevolution figure (68%) are corrected. See [CORRECTION.md](CORRECTION.md).
 
