@@ -1,0 +1,37 @@
+{
+ "human_all": 0.179,
+ "human_strict": 0.142,
+ "n_strict": 225,
+ "models": {
+  "claude-3-haiku": {
+   "ratio_all": 0.92,
+   "ratio_strict": 1.16
+  },
+  "claude-opus-4": {
+   "ratio_all": 3.2,
+   "ratio_strict": 4.05
+  },
+  "claude-sonnet-4": {
+   "ratio_all": 3.67,
+   "ratio_strict": 4.63
+  },
+  "gpt-3.5-turbo": {
+   "ratio_all": 0.95,
+   "ratio_strict": 1.2
+  },
+  "gpt-4o": {
+   "ratio_all": 2.0,
+   "ratio_strict": 2.52
+  },
+  "gpt-oss-20b": {
+   "ratio_all": 3.71,
+   "ratio_strict": 4.68
+  },
+  "llama3.2-1b": {
+   "ratio_all": 0.22,
+   "ratio_strict": 0.28
+  }
+ },
+ "ai_ratio_all": 1.56,
+ "ai_ratio_strict": 1.97
+}
